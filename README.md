@@ -52,7 +52,7 @@ To control the status of the given lamp by using two-way switches.
 
 <img width="935" height="503" alt="image" src="https://github.com/user-attachments/assets/2ac2cf12-f647-40d8-a786-6d0c57e0dfe1" />
 
-<img width="742" height="355" alt="image" src="https://github.com/user-attachments/assets/18f8048b-7688-40f2-974c-69899ddc0382" />
+<img width="1599" height="839" alt="image" src="https://github.com/user-attachments/assets/83c946d5-06f0-4fe8-9e5e-f5d90e52f12d" />
 
 ## RESULT
 
