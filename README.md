@@ -44,18 +44,15 @@ To control the status of the given lamp by using two-way switches.
 
 <img width="1050" height="760" alt="image" src="https://github.com/user-attachments/assets/982b4d46-c935-40e5-b5f8-b74fcc3003d0" />
 
-### Tabulation 1: 
-
 <img width="1272" height="565" alt="image" src="https://github.com/user-attachments/assets/b2b1fb70-76b6-4e3f-8aad-3e4bf815a8d2" />
 
 ## B. CROSS CONNECTION
 
-<img width="1214" height="696" alt="image" src="https://github.com/user-attachments/assets/8ad688e5-336c-4e7c-a7b8-76474b9154ec" />
+<img width="895" height="505" alt="image" src="https://github.com/user-attachments/assets/aa82032e-fb4c-457d-b0c1-b214592c6251" />
 
-<img width="1272" height="643" alt="image" src="https://github.com/user-attachments/assets/0319fff8-24b0-4337-b569-6c4e95c66e14" />
+<img width="935" height="503" alt="image" src="https://github.com/user-attachments/assets/2ac2cf12-f647-40d8-a786-6d0c57e0dfe1" />
 
-<img width="742" height="355" alt="image" src="https://github.com/user-attachments/assets/3d6d6e60-4bb5-400c-a46f-589e94d57b59" />
-
+<img width="742" height="355" alt="image" src="https://github.com/user-attachments/assets/18f8048b-7688-40f2-974c-69899ddc0382" />
 
 ## RESULT
 
